@@ -414,7 +414,7 @@ This project demonstrates an end-to-end machine learning pipeline for physiologi
 
 ## 👤 Author
 
-**[Your Name]**
+**shaikh zishan**
 M.Sc. Big Data Analytics
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin)](www.linkedin.com/in/shaikhzishan982)
